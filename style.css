@@ -1,0 +1,19 @@
+body{
+
+    text-align: center;
+    background-color: rgba(66, 2, 2, 0.695);   
+    color: white;
+}
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid white;
+    width: 250px;
+}
+li{
+    list-style: none;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
